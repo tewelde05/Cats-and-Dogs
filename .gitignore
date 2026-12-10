@@ -1,0 +1,24 @@
+# Dataset and trained model checkpoints
+/data/
+/data
+/checkpoints/
+*.keras
+*.h5
+*.hdf5
+
+# Python and Jupyter files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local credentials
+.env
+.env.*
+.kaggle/
+kaggle.json
+access_token
+
+# Original local draft used during Kaggle authentication
+/Dogs_vs_Cats_MLF.ipynb
